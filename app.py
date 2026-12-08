@@ -143,7 +143,7 @@ def print_colored(text: str, color: str = Colors.WHITE):
 
 
 def print_success(text: str):
-    print_colored(f"[JXE ✓] {text}", Colors.GREEN)
+    print_colored(f"[SIAM ✓] {text}", Colors.GREEN)
 
 
 def print_error(text: str):
